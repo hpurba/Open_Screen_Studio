@@ -3,3 +3,22 @@ dist/
 coverage/
 .DS_Store
 npm-debug.log*
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+.npmrc
+*.key
+*.pem
+*.p12
+*.pfx
+*.crx
+
+# Local capture sessions and browser data
+chrome-profile/
+recordings/
+*.webm
+*.mp4
+*.mov
+*.log
