@@ -2,13 +2,19 @@
 
 Record a website from the Chrome toolbar. Trim your demo in a **browser-native video editor** and export to MP4 or WebM without uploading your footage.
 
-![Shoop in the Open Screen Studio editor, with a live preview, frame controls and a multi-track timeline](docs/images/shoop-editor.webp)
+![Open Screen Studio zooms into Shoop’s fit selector as the cursor glides to a collection and back](docs/images/shoop-auto-zoom.gif)
 
-*In this Shoop walkthrough, three clicks (orange diamonds) created two automatic zooms (green blocks). The yellow selection hides the cursor for two seconds.*
+*Recorded in Chrome with Open Screen Studio. Three clicks trigger one continuous auto zoom, with cursor smoothing set to 91%.*
+
+## Inside the browser editor
 
 - **Zoom in on clicks.** Drag or resize automatic zooms on the timeline, or add your own.
 - **Edit the cursor.** Smooth movement, resize the pointer, add click ripples or hide the cursor for a scene.
 - **Frame the demo.** Choose a landscape, portrait or square canvas, then adjust the background, padding and shadow.
+
+![Shoop in the Open Screen Studio editor, with a live preview, frame controls and a multi-track timeline](docs/images/shoop-editor.webp)
+
+*Orange diamonds mark clicks, green blocks show automatic zooms, and the yellow selection hides the cursor for two seconds.*
 
 ## Install and record
 
